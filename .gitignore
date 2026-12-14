@@ -6,3 +6,8 @@ venv/
 *.sqlite3-wal
 *.sqlite3-shm
 .pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
